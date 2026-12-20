@@ -1,0 +1,11 @@
+{
+  "name": "jaws-ug-tokyo-event-image",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "npm install --no-audit --no-fund && playwright-core install chromium --only-shell",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": { "playwright-core": "1.66.1" }
+}
