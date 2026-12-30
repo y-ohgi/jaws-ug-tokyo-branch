@@ -1,0 +1,40 @@
+{
+  "kicker": "JAWS-UG東京 見本イベント",
+  "title": [
+    "サーバーレス",
+    "深夜食堂"
+  ],
+  "when": "1/20（水）19:00〜",
+  "where": "＠目黒",
+  "foot": "参加無料・現地のみ　#JAWSUG_Tokyo",
+  "talks": [
+    { "title": ["Lambdaの", "コールドスタートを味わう"], "speaker": "登壇者A" },
+    { "title": ["Step Functionsで", "仕込みを自動化"], "speaker": "登壇者B" },
+    { "title": ["DynamoDBの", "隠し味"], "speaker": "登壇者C" },
+    { "title": ["EventBridgeで", "注文をさばく"], "speaker": "登壇者D" },
+    { "title": ["SQSの行列に", "並んでみた"], "speaker": "登壇者E" },
+    { "title": ["はじめての", "API Gateway"], "speaker": "登壇者F" }
+  ],
+  "designs": [
+    {
+      "name": "noren",
+      "background": "repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 25%,transparent 25% 50%),linear-gradient(180deg,#27408b 0%,#1b2f6b 60%,#121f4a 100%)",
+      "band": "rgba(6,10,30,.72)",
+      "accent": "#ffd27a",
+      "titleFont": "Zen Old Mincho"
+    },
+    {
+      "name": "lantern",
+      "background": "radial-gradient(ellipse 60% 90% at 84% 50%,#ffb347 0%,#e8622c 34%,#8f1d1d 70%,#4a0d16 100%)",
+      "band": "rgba(30,4,8,.74)",
+      "accent": "#ffd98a",
+      "titleFont": "M PLUS Rounded 1c"
+    },
+    {
+      "name": "midnight",
+      "background": "radial-gradient(ellipse 80% 80% at 78% 108%,#3d97f5 0%,#1a7ad0 18%,#0f9c9a 44%,#0a6470 68%,#06202f 100%)",
+      "accent": "#ffc861",
+      "titleFont": "M PLUS 1p"
+    }
+  ]
+}
